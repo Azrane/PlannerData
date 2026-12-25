@@ -1,0 +1,49 @@
+name: Update
+
+# Refreshes every game's events, and adds pictures the data names and icons/ lacks.
+on:
+  push:
+    branches: [main]
+    paths: ["*/gamedata.json", "tools/**"]
+  schedule:
+    - cron: "47 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      # One source being down shouldn't stop the others.
+      - name: Fetch
+        run: |
+          failed=0
+          for tool in tools/*/events.py tools/*/icons.py; do
+            echo "$tool"
+            python3 "$tool" || failed=1
+          done
+          python3 tools/check.py
+          echo "failed=$failed" >> "$GITHUB_ENV"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- '*/events.json' '*/icons'
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Update events and pictures"
+            git pull --rebase
+            git push
+          fi
+      - run: exit "$failed"

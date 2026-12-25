@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "game": "zzz",
+  "game_version": "3.4.0",
+  "files": {
+    "gamedata": {
+      "schema": 1,
+      "built": 1798159173,
+      "bytes": 195573,
+      "sha256": "1c4411b2929e2f837370ca4a46af4a2985d034cca061775fe27a936ff14537c1"
+    },
+    "lists": {
+      "schema": 1,
+      "built": 1798159173,
+      "bytes": 116833,
+      "sha256": "ab304c54f84a46318337d051bdcd97dca05f8ec321b33f9b7b91a3d5ebfa709e"
+    }
+  }
+}
