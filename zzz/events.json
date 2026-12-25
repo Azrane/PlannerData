@@ -25,16 +25,6 @@
       "url": "https://zenless-zone-zero.fandom.com/wiki/Enigma_of_the_Labyrinth:_Operation_Bagel_II"
     },
     {
-      "id": "Deadly Assault/2026-09-25",
-      "name": "Deadly Assault",
-      "start": "2026-09-25 04:00:00",
-      "end": "2026-10-09 03:59:59",
-      "server_time": true,
-      "kind": "Deadly Assault",
-      "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-09-25"
-    },
-    {
       "id": "The Final Callback/2026-09-30",
       "name": "The Final Callback",
       "start": "2026-09-30 12:00:00",
@@ -483,6 +473,16 @@
       "kind": "In-Game",
       "group": "Check-In",
       "url": "https://zenless-zone-zero.fandom.com/wiki/Starbound_Rendezvous"
+    },
+    {
+      "id": "Shiyu Defense/Critical Node/2026-12-25",
+      "name": "Shiyu Defense: Critical Node",
+      "start": "2026-12-25 04:00:00",
+      "end": "2027-01-08 03:59:59",
+      "server_time": true,
+      "kind": "Critical Node",
+      "group": "Outpost Battlefront",
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-12-25"
     },
     {
       "id": "Snap! Tracking Hot Topics!",
