@@ -19,7 +19,7 @@ HOSTS = ["https://gi.yatta.moe/assets/UI/{}.png", "https://gi.yatta.moe/assets/U
          "https://gi.yatta.moe/assets/UI/furnitureSuite/{}.png", "https://enka.network/ui/{}.png"]
 PNG = b"\x89PNG\r\n\x1a\n"
 # Shown by the app without being in the data (see GameData::icon_names in GC-Rust).
-APP = ["UI_AvatarIcon_PlayerBoy", "UI_Icon_DailyCommission", "UI_ItemIcon_106"] + \
+APP = ["UI_AvatarIcon_PlayerBoy", "UI_Icon_DailyCommission", "UI_ItemIcon_106", "UI_ItemIcon_141"] + \
       [f"UI_Buff_Element_{e}" for e in ("Electric", "Fire", "Grass", "Ice", "Rock", "Water", "Wind")] + \
       [f"UI_GachaTypeIcon_{w}" for w in ("Bow", "Catalyst", "Claymore", "Pole", "Sword")]
 
