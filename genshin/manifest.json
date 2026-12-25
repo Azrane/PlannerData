@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "game": "genshin",
+  "game_version": "7.3.0",
+  "files": {
+    "gamedata": {
+      "schema": 1,
+      "built": 1798084147,
+      "bytes": 2287866,
+      "sha256": "176723eae79e2ca6d9555c3a28c18a0c2a52e27334c25e4e6af998b406469fa8"
+    },
+    "lists": {
+      "schema": 1,
+      "built": 1798084147,
+      "bytes": 492189,
+      "sha256": "5624578b08d9c4d413438541ba19653aed3b0acf9e4739aaaa3bfa973f725ded"
+    }
+  }
+}

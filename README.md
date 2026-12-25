@@ -5,6 +5,7 @@ folder is laid out the same way.
 
 | Folder | Game | App |
 | --- | --- | --- |
+| `genshin/` | Genshin Impact | Genshin Planner |
 | `zzz/` | Zenless Zone Zero | Zenless Planner |
 
 ## A game's folder
@@ -49,6 +50,9 @@ Make its folder with the two data files, add `tools/<game>/events.py` and `tools
 
 ## Sources
 
+- Genshin Impact: [AnimeGameData](https://github.com/DimbreathBot/AnimeGameData), pictures from [Project Amber](https://gi.yatta.moe/)
+  and [Enka.Network](https://enka.network/), some from the [Genshin Impact Wiki](https://genshin-impact.fandom.com/) (CC BY-SA),
+  and event dates and pictures from [paimon.moe](https://github.com/MadeBaruna/paimon-moe)'s timeline (MIT, Copyright (c) 2021 Made Baruna).
 - Zenless Zone Zero: [ZenlessData](https://git.mero.moe/dimbreath/ZenlessData), [Enka.Network](https://enka.network/) for portraits,
   and the [Zenless Zone Zero Wiki](https://zenless-zone-zero.fandom.com/) (CC BY-SA) for event dates and other pictures.
 
