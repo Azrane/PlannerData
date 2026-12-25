@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Downloads the pictures genshin/ names and genshin/icons/ doesn't have yet.
 
-Every picture comes from the community game-asset hosts (tried in order). A few that the app
+Every picture comes from the community game-asset hosts (tried in order, including yatta's
+furniture/ and furnitureSuite/ folders for the blueprint lists). A few that the app
 draws for itself (element and weapon-type badges, the other Traveler) aren't named in the data,
 so they're listed here. A picture nobody has yet is tried again next time. Event pictures are
 saved by events.py.
@@ -13,7 +14,9 @@ import urllib.request
 
 GAME = pathlib.Path(__file__).resolve().parents[2] / "genshin"
 OUT = GAME / "icons"
-HOSTS = ["https://gi.yatta.moe/assets/UI/{}.png", "https://enka.network/ui/{}.png"]
+# yatta keeps furnishing, set and achievement pictures in subfolders of assets/UI/.
+HOSTS = ["https://gi.yatta.moe/assets/UI/{}.png", "https://gi.yatta.moe/assets/UI/furniture/{}.png",
+         "https://gi.yatta.moe/assets/UI/furnitureSuite/{}.png", "https://enka.network/ui/{}.png"]
 PNG = b"\x89PNG\r\n\x1a\n"
 # Shown by the app without being in the data (see GameData::icon_names in GC-Rust).
 APP = ["UI_AvatarIcon_PlayerBoy", "UI_Icon_DailyCommission", "UI_ItemIcon_106"] + \
@@ -37,7 +40,9 @@ def named(value):
 
 
 def fetch(name):
-    for host in HOSTS:
+    # Furnishing and set pictures are named UI_Homeworld_*: try their folders first.
+    hosts = sorted(HOSTS, key=lambda h: "/furniture" not in h) if name.startswith("UI_Homeworld") else HOSTS
+    for host in hosts:
         try:
             req = urllib.request.Request(host.format(name), headers={"User-Agent": "planner-data"})
             with urllib.request.urlopen(req, timeout=30) as r:
