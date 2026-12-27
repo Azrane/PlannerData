@@ -5,15 +5,15 @@
   "files": {
     "gamedata": {
       "schema": 1,
-      "built": 1798159173,
-      "bytes": 195573,
-      "sha256": "1c4411b2929e2f837370ca4a46af4a2985d034cca061775fe27a936ff14537c1"
+      "built": 1798373109,
+      "bytes": 195823,
+      "sha256": "62f2e69d6f44a635273b368d3fc19b88083b49c58975d4dece942f7fdde326a6"
     },
     "lists": {
       "schema": 1,
-      "built": 1798345429,
+      "built": 1798373109,
       "bytes": 330439,
-      "sha256": "417896dbca670f41145198b3e38f6f08315b5d77913567f10918520a914a83e4"
+      "sha256": "edae3f65f3a9ce3bf2b84ba13c904312c288046383eb72d5c5d4b08e728d9132"
     }
   }
 }
