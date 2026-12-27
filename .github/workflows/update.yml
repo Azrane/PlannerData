@@ -46,4 +46,8 @@ jobs:
             git pull --rebase
             git push
           fi
+      - name: Publish the pictures in one file per game
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/pack.py "$RUNNER_TEMP/pictures" --publish
       - run: exit "$failed"

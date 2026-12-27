@@ -35,6 +35,10 @@ folder is laid out the same way.
 - **Events** have an `id`, a `name`, a `start` and an `end` (or null) as `YYYY-MM-DD HH:MM:SS`. With `server_time` that's
   the clock of each server; without, it's UTC+8. `end_server_time` is there when
   the end differs from the start in that. `kind`, `group`, `url` and `icon` are optional.
+- **Pictures are kept as they come**, never shrunk. An app scales them itself.
+- **Pictures in one file:** every game version has a release `<game>-pictures-<version>` with `pictures.zip`, which has
+  everything in `icons/` except event pictures (`Event_*`). Apps get it when many pictures are missing, and
+  single files otherwise. The Update action makes it, and replaces it when a picture is added or changed.
 - **Releases** of the apps are tagged `<game>-v<version>`.
 
 `tools/check.py` checks these rules, and runs on every push.

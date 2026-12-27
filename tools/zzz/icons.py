@@ -2,8 +2,8 @@
 """Downloads the pictures zzz/gamedata.json names and zzz/icons/ doesn't have yet.
 
 Portraits and W-Engines come from Enka.Network, the rest from the Zenless Zone Zero Wiki's public API,
-50 names at a time. Boss materials move in the game, so the wiki has animated GIFs of them (2 MB each); only
-the first frame is kept. Needs Pillow. A picture nobody has yet is tried again next time.
+50 names at a time. They're kept as they are, except that boss materials move in the game, so the wiki may have
+animated GIFs of them (2 MB each); only the first frame is kept. Needs Pillow. A picture nobody has yet is tried again next time.
 """
 import io
 import json
@@ -18,7 +18,6 @@ API = "https://zenless-zone-zero.fandom.com/api.php"
 ENKA = "https://enka.network/ui/zzz/"
 GAME = pathlib.Path(__file__).resolve().parents[2] / "zzz"
 OUT = GAME / "icons"
-SIZE = 128
 PNG, GIF = b"\x89PNG", b"GIF8"
 
 
@@ -28,12 +27,12 @@ def get(url):
         return r.read()
 
 
-def small(body):
-    """A picture's first frame, no bigger than an app draws it."""
-    img = Image.open(io.BytesIO(body)).convert("RGBA")
-    img.thumbnail((SIZE, SIZE))
+def still(body):
+    """A PNG as it is, or an animation's first frame."""
+    if body.startswith(PNG):
+        return body
     out = io.BytesIO()
-    img.save(out, "PNG", optimize=True)
+    Image.open(io.BytesIO(body)).convert("RGBA").save(out, "PNG", optimize=True)
     return out.getvalue()
 
 
@@ -70,7 +69,7 @@ def main():
             body = get(url) if url else b""
             if not body.startswith((PNG, GIF)):
                 raise ValueError("no picture")
-            (OUT / f"{t['icon']}.png").write_bytes(small(body))
+            (OUT / f"{t['icon']}.png").write_bytes(still(body))
             saved += 1
         except (OSError, ValueError) as e:
             print(f"{t['icon']} {t['name']}: {e}")
