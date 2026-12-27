@@ -31,7 +31,7 @@ folder is laid out the same way.
 - **Costs** are lists of `[material id, amount]`. Money is a material too.
 - **Recipes** are `result`, `input`, `count` and `fee`.
 - **EXP** lists hold what each next level takes, lowest level first.
-- **Lists** have a `key`, a `title` and `groups` of `items`, each with an `id`, a `name`, and maybe `desc` and `reward`.
+- **Lists** have a `key`, a `title` and `groups` of `items`, each with an `id`, a `name`, and maybe `desc`, `reward` and `version` (the game version it came with).
 - **Events** have an `id`, a `name`, a `start` and an `end` (or null) as `YYYY-MM-DD HH:MM:SS`. With `server_time` that's
   the clock of each server; without, it's UTC+8. `end_server_time` is there when
   the end differs from the start in that. `kind`, `group`, `url` and `icon` are optional.
