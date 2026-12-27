@@ -58,7 +58,7 @@ Make its folder with the two data files, add `tools/<game>/events.py` and `tools
   and [Enka.Network](https://enka.network/), some from the [Genshin Impact Wiki](https://genshin-impact.fandom.com/) (CC BY-SA),
   and event dates and pictures from [paimon.moe](https://github.com/MadeBaruna/paimon-moe)'s timeline (MIT, Copyright (c) 2021 Made Baruna).
 - Zenless Zone Zero: [ZenlessData](https://git.mero.moe/dimbreath/ZenlessData), [Enka.Network](https://enka.network/) for portraits,
-  and the [Zenless Zone Zero Wiki](https://zenless-zone-zero.fandom.com/) (CC BY-SA) for event dates and other pictures.
+  and the [Zenless Zone Zero Wiki](https://zenless-zone-zero.fandom.com/) (CC BY-SA) for event dates and pictures, and other pictures.
   Until the wiki has them, 110012 and 110517 are crops of [Game8](https://game8.co/games/Zenless-Zone-Zero)'s pictures.
   Delete the two files once it does, and the Update action gets the wiki's.
 

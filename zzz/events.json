@@ -42,7 +42,8 @@
       "server_time": true,
       "kind": "Critical Node",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-10-02"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-10-02",
+      "icon": "Event_ff5622c51e71"
     },
     {
       "id": "Deadly Assault/2026-10-09",
@@ -52,7 +53,8 @@
       "server_time": true,
       "kind": "Deadly Assault",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-10-09"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-10-09",
+      "icon": "Event_61a9c643927e"
     },
     {
       "id": "Data Bounty: Combat Simulation/2026-10-14",
@@ -62,7 +64,8 @@
       "server_time": true,
       "kind": "In-Game",
       "group": "Double Drops",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Data_Bounty:_Combat_Simulation/2026-10-14"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Data_Bounty:_Combat_Simulation/2026-10-14",
+      "icon": "Event_244e4ac90e80"
     },
     {
       "id": "Shiyu Defense/Critical Node/2026-10-16",
@@ -72,7 +75,8 @@
       "server_time": true,
       "kind": "Critical Node",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-10-16"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-10-16",
+      "icon": "Event_ff5622c51e71"
     },
     {
       "id": "All-New Program/2026-10-21",
@@ -104,7 +108,8 @@
       "end_server_time": true,
       "kind": "In-Game",
       "group": "",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/New_Eridu_City_Fund/2026-10-21"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/New_Eridu_City_Fund/2026-10-21",
+      "icon": "Event_89102af58e52"
     },
     {
       "id": "The Final Callback/2026-10-21",
@@ -145,7 +150,8 @@
       "server_time": true,
       "kind": "Deadly Assault",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-10-23"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-10-23",
+      "icon": "Event_61a9c643927e"
     },
     {
       "id": "Cyber Miracle Healer, on Duty!",
@@ -165,7 +171,8 @@
       "server_time": true,
       "kind": "Critical Node",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-10-30"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-10-30",
+      "icon": "Event_ff5622c51e71"
     },
     {
       "id": "Advanced Bounty: Area Patrol/2026-11-04",
@@ -185,7 +192,8 @@
       "server_time": true,
       "kind": "Deadly Assault",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-11-06"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-11-06",
+      "icon": "Event_61a9c643927e"
     },
     {
       "id": "\"En-Nah\" Into Your Lap/2026-11-11",
@@ -225,7 +233,8 @@
       "server_time": true,
       "kind": "Critical Node",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-11-13"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-11-13",
+      "icon": "Event_ff5622c51e71"
     },
     {
       "id": "Repair! Drifting Art",
@@ -246,7 +255,8 @@
       "end_server_time": false,
       "kind": "Deadly Assault",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-11-20"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-11-20",
+      "icon": "Event_61a9c643927e"
     },
     {
       "id": "Return to Ridu: Dreams Reborn",
@@ -256,7 +266,8 @@
       "server_time": true,
       "kind": "Web",
       "group": "Pre-Registration & Returning",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Return_to_Ridu:_Dreams_Reborn"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Return_to_Ridu:_Dreams_Reborn",
+      "icon": "Event_d60165776b2c"
     },
     {
       "id": "The Final Battle Before Dawn",
@@ -276,7 +287,8 @@
       "server_time": true,
       "kind": "In-Game",
       "group": "Double Drops",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Data_Bounty:_Combat_Simulation/2026-11-25"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Data_Bounty:_Combat_Simulation/2026-11-25",
+      "icon": "Event_244e4ac90e80"
     },
     {
       "id": "Shiyu Defense/Critical Node/2026-11-27",
@@ -286,7 +298,8 @@
       "server_time": true,
       "kind": "Critical Node",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-11-27"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-11-27",
+      "icon": "Event_ff5622c51e71"
     },
     {
       "id": "All-New Program/2026-12-02",
@@ -297,7 +310,8 @@
       "end_server_time": true,
       "kind": "In-Game",
       "group": "Check-In",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/All-New_Program/2026-12-02"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/All-New_Program/2026-12-02",
+      "icon": "Event_fa6f37413503"
     },
     {
       "id": "Deadly Assault/2026-12-02",
@@ -308,7 +322,8 @@
       "end_server_time": true,
       "kind": "Deadly Assault",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-12-02"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-12-02",
+      "icon": "Event_61a9c643927e"
     },
     {
       "id": "Enigma of the Labyrinth: Dark Dungeon Survival",
@@ -328,7 +343,8 @@
       "server_time": false,
       "kind": "In-Game",
       "group": "",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Filmgoer_Thank-You_Gift/2026-12-02"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Filmgoer_Thank-You_Gift/2026-12-02",
+      "icon": "Event_c359906870d1"
     },
     {
       "id": "Lost in a Theatrical Dream",
@@ -339,7 +355,8 @@
       "end_server_time": true,
       "kind": "In-Game",
       "group": "Flagship",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Lost_in_a_Theatrical_Dream"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Lost_in_a_Theatrical_Dream",
+      "icon": "Event_7d49696514a6"
     },
     {
       "id": "New Eridu City Fund/2026-12-02",
@@ -350,7 +367,8 @@
       "end_server_time": true,
       "kind": "In-Game",
       "group": "",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/New_Eridu_City_Fund/2026-12-02"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/New_Eridu_City_Fund/2026-12-02",
+      "icon": "Event_89102af58e52"
     },
     {
       "id": "Opening Act: Enter the Knight",
@@ -371,7 +389,8 @@
       "end_server_time": true,
       "kind": "In-Game",
       "group": "Potential Hypothesis",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Potential_Hypothesis:_Thundering_Feather"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Potential_Hypothesis:_Thundering_Feather",
+      "icon": "Event_43bd12d963cd"
     },
     {
       "id": "Special Visitor/2026-12-02",
@@ -381,7 +400,8 @@
       "server_time": false,
       "kind": "In-Game",
       "group": "Special Visitor",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Special_Visitor/2026-12-02"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Special_Visitor/2026-12-02",
+      "icon": "Event_4ff3f4a2db72"
     },
     {
       "id": "The Final Callback/2026-12-02",
@@ -392,7 +412,8 @@
       "end_server_time": true,
       "kind": "In-Game",
       "group": "",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Callback/2026-12-02"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Callback/2026-12-02",
+      "icon": "Event_127797c1d728"
     },
     {
       "id": "Speak Your Mind Tea Party!",
@@ -402,7 +423,8 @@
       "server_time": true,
       "kind": "In-Game",
       "group": "",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Speak_Your_Mind_Tea_Party%21"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Speak_Your_Mind_Tea_Party%21",
+      "icon": "Event_e484a06a29c5"
     },
     {
       "id": "Shiyu Defense/Critical Node/2026-12-11",
@@ -412,7 +434,8 @@
       "server_time": true,
       "kind": "Critical Node",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-12-11"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-12-11",
+      "icon": "Event_ff5622c51e71"
     },
     {
       "id": "Advanced Bounty: Area Patrol/2026-12-14",
@@ -432,7 +455,8 @@
       "server_time": true,
       "kind": "In-Game",
       "group": "Daily Exchange",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Unbelievable_Heart%21"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Unbelievable_Heart%21",
+      "icon": "Event_4766f5e7c24b"
     },
     {
       "id": "Deadly Assault/2026-12-18",
@@ -442,7 +466,8 @@
       "server_time": true,
       "kind": "Deadly Assault",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-12-18"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-12-18",
+      "icon": "Event_61a9c643927e"
     },
     {
       "id": "\"En-Nah\" Into Your Lap/2026-12-23",
@@ -452,7 +477,8 @@
       "server_time": true,
       "kind": "In-Game",
       "group": "Check-In",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/%22En-Nah%22_Into_Your_Lap/2026-12-23"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/%22En-Nah%22_Into_Your_Lap/2026-12-23",
+      "icon": "Event_07f839088e0c"
     },
     {
       "id": "Operation Maximum Decibels",
@@ -462,7 +488,8 @@
       "server_time": true,
       "kind": "In-Game",
       "group": "",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Operation_Maximum_Decibels"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Operation_Maximum_Decibels",
+      "icon": "Event_4a9a282c1aec"
     },
     {
       "id": "Starbound Rendezvous",
@@ -472,7 +499,8 @@
       "server_time": true,
       "kind": "In-Game",
       "group": "Check-In",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Starbound_Rendezvous"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Starbound_Rendezvous",
+      "icon": "Event_7ff290a180ec"
     },
     {
       "id": "Shiyu Defense/Critical Node/2026-12-25",
@@ -482,7 +510,8 @@
       "server_time": true,
       "kind": "Critical Node",
       "group": "Outpost Battlefront",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-12-25"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-12-25",
+      "icon": "Event_ff5622c51e71"
     },
     {
       "id": "Snap! Tracking Hot Topics!",
@@ -502,7 +531,8 @@
       "server_time": true,
       "kind": "In-Game",
       "group": "Check-In",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Surprises_Are_on_the_Way/2027-01-01"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Surprises_Are_on_the_Way/2027-01-01",
+      "icon": "Event_9fe8b361bd91"
     },
     {
       "id": "Data Bounty: Combat Simulation/2027-01-07",
@@ -512,7 +542,8 @@
       "server_time": true,
       "kind": "In-Game",
       "group": "Double Drops",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Data_Bounty:_Combat_Simulation/2027-01-07"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Data_Bounty:_Combat_Simulation/2027-01-07",
+      "icon": "Event_244e4ac90e80"
     }
   ]
 }
