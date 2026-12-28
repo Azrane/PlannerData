@@ -2,8 +2,8 @@
   "schema": 1,
   "game": "genshin",
   "game_version": "7.3.0",
-  "source_commit": "6e217d1791464f5ed4b1d821aa4ab61018dbb3ce",
-  "built": 1798084147,
+  "source_commit": "660786898272e87b5c80560aa4b1e0f6b7cd908c",
+  "built": 1798259728,
   "materials": [
     {
       "id": 202,
