@@ -25,16 +25,6 @@
       "url": "https://zenless-zone-zero.fandom.com/wiki/Enigma_of_the_Labyrinth:_Operation_Bagel_II"
     },
     {
-      "id": "The Final Callback/2026-09-30",
-      "name": "The Final Callback",
-      "start": "2026-09-30 12:00:00",
-      "end": "2026-10-20 14:59:59",
-      "server_time": true,
-      "kind": "In-Game",
-      "group": "",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Callback/2026-09-30"
-    },
-    {
       "id": "Shiyu Defense/Critical Node/2026-10-02",
       "name": "Shiyu Defense: Critical Node",
       "start": "2026-10-02 04:00:00",
@@ -521,7 +511,8 @@
       "server_time": true,
       "kind": "In-Game",
       "group": "Snap!",
-      "url": "https://zenless-zone-zero.fandom.com/wiki/Snap%21_Tracking_Hot_Topics%21"
+      "url": "https://zenless-zone-zero.fandom.com/wiki/Snap%21_Tracking_Hot_Topics%21",
+      "icon": "Event_1de259e759d7"
     },
     {
       "id": "Surprises Are on the Way/2027-01-01",
@@ -532,7 +523,17 @@
       "kind": "In-Game",
       "group": "Check-In",
       "url": "https://zenless-zone-zero.fandom.com/wiki/Surprises_Are_on_the_Way/2027-01-01",
-      "icon": "Event_9fe8b361bd91"
+      "icon": "Event_510e9cad03d0"
+    },
+    {
+      "id": "The Final Callback/2027-01-01",
+      "name": "The Final Callback",
+      "start": "2027-01-01 12:00:00",
+      "end": "2027-01-12 14:59:59",
+      "server_time": true,
+      "kind": "In-Game",
+      "group": "",
+      "url": "https://zenless-zone-zero.fandom.com/wiki/The_Final_Callback/2027-01-01"
     },
     {
       "id": "Data Bounty: Combat Simulation/2027-01-07",
